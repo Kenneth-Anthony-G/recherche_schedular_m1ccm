@@ -1,0 +1,2 @@
+# Dépendances requises pour le planificateur d'emploi du temps SAT/MaxSAT
+python-sat>=1.8.0
